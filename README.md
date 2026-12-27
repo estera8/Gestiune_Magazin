@@ -20,9 +20,9 @@ Proiectul este organizat în trei module principale:
 
 ## 4. Diagrama UML
 
-Diagrama Use Case prezintă actorii sistemului și principalele funcționalități ale acestuia.
+Diagrama Use Case a sistemului de gestionare a magazinului:
 
-Diagrama este disponibilă în folderul `diagrams`.
+![Diagrama UML](diagrams/Use_diagram.png)
 
 ## 5. Prototipul aplicației
 
